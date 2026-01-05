@@ -1,0 +1,626 @@
+#using print very well
+print("hello world")
+print(f"    /\ ")
+print(f"   /  \ ")
+print(f"  /    \ ")
+print(f" /______\ ")
+
+print("Hello" * 3)
+CHARACTERSNAME = ("Fb_eva")
+CharacterAge = ("17")
+print("hi everyone i am", CharacterAge + ",")
+print(CHARACTERSNAME, "is the course rep of computer science department,")
+print(CHARACTERSNAME,"is", CharacterAge, "yrs old,")
+print(CHARACTERSNAME, "love food.")
+
+#print and varibles assignment
+num = 20.435
+name = "Hello Afolake"
+name.new = "HELLO \"python\""
+print("my name is {} and i am {} years old".format(name,num))
+name_counter = len(name)
+print (len(name)) #use to count how many letter are in the string
+print(name.lower())
+print(name.split())
+print (name.replace("FOLAKE", "IMOLE"))
+print(name.join(["i","am","Isaac"]))
+print(CHARACTERSNAME.islower())
+print(CHARACTERSNAME.upper().isupper())
+print(name.isupper())
+is_female = True
+print(name.lower(), "score is", str(num))
+
+#getting input from users 
+USERNAME = input("input your name: ")
+USERAGE = input("input your age: ")
+print(f"Hello {USERNAME} ! \n your age is {USERAGE}")
+
+#here  learning how to use input continuation
+user_city = input("what is the name of your city")
+print(f"your city is {user_city}")
+user_pet = input("what is the name of your pet")
+print(f"your pet is {user_pet}")
+print("your brand name is", user_city +' '+ user_pet)
+
+#arithmetic operations
+'''Exponent'''
+a = 2**3
+print(a)
+'''modulus/remainder'''
+b = 22%8
+print (b)
+'''Integer division/floored quotient'''
+c = 33//9
+print(c)
+print(42+5*3)
+print((42+5)*3)
+
+#HOW TO CHECK DIFFERENT DATA TYPES ON PYTHON
+v = ['🫠', True, 54]
+w = 23.86
+x = "Hello"
+y = False
+z = 290
+print(type(v))
+print(type(w))
+print(type(x))
+print(type(y))
+print(type(z))
+
+#using if and else statement
+#using 'if' with 'and'
+user_gender = input("what is your gender: ")
+user_age = int(input("input your age: "))
+if user_gender.lower() == 'male' and user_age >= 18:
+    print("you are a Male aAdult")
+elif user_gender.lower() == 'male' and user_age < 18:
+    print("baby boy grow up")
+elif user_gender.lower() == 'female' and user_age >= 18:
+    print("you are a Female Adult")
+elif user_gender.lower() == 'female' or user_age < 18:
+    print("baby girl grow up")
+else:
+    print("enter a valid age or gender")
+
+num = 40
+num = 28
+num = 47
+def maxNum (num1,num2,num3):
+    if num1 >= num2 and num1 >= num2:
+       return num1
+    elif num2 >= num1 and num2 >= num3:
+       return num2
+    else:
+        return num3
+    
+print(maxNum (num,num,num))
+
+courseList = []
+while True:
+  UserCourses = input("what is your course combo for Post utme? (or type 'quit' to exit): ")
+   
+  if UserCourses.lower == "quit": 
+    break
+  else:
+    courseList.append(UserCourses)
+
+PassengerAge = int(input("what is your age: "))
+amount = 0
+if 0 < PassengerAge < 13:
+   amount += 100
+elif 20 > PassengerAge >= 13:
+   amount += 150
+elif 60 > PassengerAge >= 20:
+   amount += 200
+elif PassengerAge >= 60:
+   amount += 50
+else:
+   print("Enter a valid age")
+
+age = int(input("please enter your age: "))
+print(f"you typed {age} ")
+if age >= 18:
+     print ("you can now watch the movie")
+elif age <18:
+     print ("sorry you cannot watch the movie")
+else:
+     print ('please enter a valid number')
+
+name = input ("please your name:")
+print (name)
+
+# math formulas 
+numA = -40.8923
+print(abs(numA))
+numB = 16
+NumB = 5
+numbers = [2,3,4,5,6,7,8]
+product = 1
+for num in numbers: 
+   product *= num
+   print("The product is:", product)
+print(pow(numB,NumB))
+print(max(numB,NumB))
+print(min(numB,NumB))
+print(round(num))
+#how to use round
+print(round(1789.2,-2)) #used for rounding to the nearest tens, hundreds  - output(1800)
+print(round(3.14159,3)) #used for rounding to a specific number of decimal places  - output(3.142)
+print(round(3.5,0)) #just normal rounding up  - output(4)
+print(abs(numA))
+
+#converting one data type to another
+print(float(23))
+print(int(4.76))#it rounds things down  - e.g the output of this would be 4 but
+'''round, round things up'''
+print(round(4.76)) #this output would be 5
+
+from math import * 
+#using the list 'numbers'
+total = sum(numbers)
+print (total)
+
+num = 20.435
+print(floor(num))
+print(ceil(num))
+print(sqrt(numB))
+
+import math
+print("The product is: ", math.prod(numbers))
+
+from math import  *
+TotalFruit = 26
+totalApple = TotalFruit/2
+num_pies = totalApple/3
+print(floor(num_pies))
+print()
+
+#date display
+day_date = 27
+month_date = "October"
+year_date = 2025
+print(f"Today's date is {day_date}/{month_date}/{year_date}")
+
+# - common built-in functions in RANDOM
+#Returns a random float number between 0.0 and 1.0 (not including 1.0)
+import random
+print(random.random())
+# - random.randint - returns a random integer between 1 and 6 (inclusive)
+print(random.randint(1,6))
+# - random,randrange(start,stop,step) - return a random number from a range
+print(random.randrange(0,10,2)) # random even number between 0 and 8. 0,2,4,6,8
+# - Returns a random element from a list,tuple, or string
+anything= ["skljis","hsussj","skahkdal"]
+print(random.choice(anything))
+# - random.choice(sequence, k=n) - picks 'n' random elements(with replacement) 
+print(random.choice(anything, k=5))
+# - random.sample(sequence,n) - pick 'n' unique random element (no duplicates)
+lottery = random.sample(range(1,50),6)
+print(lottery)
+# - randomly shuffle the list in place (rearranges the items).
+deck = [1,2,3,4,5]
+random.shuffle(deck)
+print(deck)
+# - random.seed - controls randomness so  results are reproductille
+#Normally every time you run your code,random gives different results. 
+#but if you use seed(value), python will remember that "value" and alays generate the same sequence of random numbers
+random.seed(10)
+print(random.randint(1,100))
+
+#for loops
+fruits = ("pineapple","orange","mango")
+for variables in fruits:
+   print (variables)
+
+#multiplication time table different ways
+print("Here's the mltiplication table")
+for num_set1 in range(2, 13):
+ for num_set2 in range(2, 13):
+        print(f"{num_set1} x {num_set2} = {num_set1 * num_set2}")
+
+counter = 1
+while counter < 13:
+   for num in range(1,13):
+       print(f"{counter} x {num} = {counter * num}")
+
+   print("\n multiplication time table")
+   counter += 1
+
+NUMA = range(1,13)
+NUMB = range(1,13)
+for numbers in NUMA:
+   for number in NUMB:
+    print(number, "x", number, "=" , number*numbers)
+
+num_b = range(1,13)
+counter = 1
+while counter < 13:
+   for num in num_b:
+      print(f"{counter} x {num} = {counter * num}")
+
+   print("\n multiplication time table")
+   counter += 1
+
+NUMA = range(1,13)
+NUMB = range(1,13)
+for numbers in NUMA:
+   for number in NUMB:
+      print(number, "x", number, "=" , number*numbers)
+   print("just for fun \n")
+
+
+'''CGPA calculator'''
+#using while boolean loop and placing in a list
+#still needs work
+#using while and if and else statement
+scores = []
+GRADES = []
+mean = True 
+while mean:
+  input_score = input("Enter your score (when done type '0000'): ")
+  if input_score.lower() == "0000":
+    INT_SCORE = int(input_score)
+    scores.append(INT_SCORE)
+    scores.pop()
+    mea = False
+  
+for score in scores:
+      if score < 100 and score >= 70:
+        alph = "A"
+        GRADES.append(alph)
+
+      elif score< 70 and score >= 60:
+        alph = "B"
+        GRADES.append(alph)
+
+      elif score < 60 and score >= 50:
+        alph = "C"
+        GRADES.append(alph)
+      
+      elif score < 50 and score >= 45:
+        alph = "D"
+        GRADES.append(alph)
+
+      elif score < 45 and score >= 40:
+        alph = "E"
+        GRADES.append(alph)
+
+      else:
+        alph = "E"
+        GRADES.append(alph)
+
+List_Courses = [] 
+unit_courses = []
+score_courses = []
+Score_grades = []
+score_unit = []
+GPA_Courses = []
+
+while True:
+    courses = input("\nEnter the course code u did in this semester (when done type done): ").upper().strip()
+    if courses.lower() == "done":
+      correcting_input = input("Did you enter a wrong input when calculating your CGPA 'yes' or 'no': ")
+      if correcting_input == "yes":
+       # do corrections
+        correcting_options = input("where did u make the mistake \n Type 1 for course code \n Type 2 for units \n Type 3 for score\n: ")
+        if correcting_options == "1":
+           for course in List_Courses:
+              correcting_course = input("Which course code do u want to change: ")
+              if correcting_course in List_Courses:
+               new_course = input("Enter the correct course code: ").strip().upper()
+               index = List_Courses.index(correcting_course)
+               List_Courses[index] = new_course
+               print("✅ Course updated successfully.")
+               print(f"\n")
+
+        elif correcting_options == "2":
+           correcting_unit = input("What the unit of the course do u want to change: ")
+           if correcting_unit in List_Courses:
+               new_unit = input("Enter the correct unit code: ").strip().upper()
+               index = unit_courses.index(correcting_unit)
+               List_Courses[index] = new_unit
+               print("✅ Course updated successfully.")
+               print(f"\n")
+               
+        elif correcting_options == "3":
+           course_to_change = input("Which course code's score do you want to change? ").strip().upper()
+           if course_to_change in List_Courses:
+            new_score = int(input("Enter the correct score: "))
+            idx = List_Courses.index(course_to_change)
+            score_courses[idx] = new_score
+            print("✅ Score updated successfully")
+        else:
+            print("⚠ Course not found.")
+            break
+      else:
+          break
+      break   # 🚨 stops the outer loop fully
+    else:
+       List_Courses.append(courses)
+   # then ask for units and score
+       
+    while True:
+       unit_course = input("Enter the unit of the course: ")
+
+       if unit_course.isdigit():  # check if input is a number
+        UNITS = int(unit_course)  #NOTE .isdigit DOESN'T WORK WITH 'int'
+
+        if UNITS < 0:  # check if it's less than zero
+            print("\nUnits cannot be less than zero. Type your correct course unit.")
+            continue  # ask again
+        else:
+            if len(unit_course) > 1:
+               print("\nUnits can only be in tens, Try again")
+               continue
+            else:
+               unit_courses.append(UNITS)
+               break  # valid input, exit loop
+       else:
+        print("\nPlease enter a valid number for course unit.")
+        continue
+
+# Now collect the score
+    while True:
+       score_course = input("Enter what you scored: ")
+
+       if score_course.isdigit():  # check if input is a number
+        SCORES = int(score_course)
+
+        if SCORES < 0:  # check if it's less than zero
+            print("Your score cannot be less than zero. Type your correct score.")
+            continue  # ask again
+        else:
+            if SCORES > 100:
+               print("\nScore can not be more than 100, Try again")
+               continue
+            else:
+               score_courses.append(SCORES)
+               break  # valid input, exit loop
+       else:
+        print("\nPlease enter a valid number for score.")
+
+for course, score in zip(List_Courses,score_courses):
+   print (f" Your scored {score} in {course}")
+print(f"\n")
+
+for score in score_courses:
+   if score < 100 and score >= 70:
+      alph = "A"
+      Score_grades.append(alph)
+      score_unit.append(5)
+   elif score< 70 and score >= 60:
+      alph = "B"
+      Score_grades.append(alph)
+      score_unit.append(4)
+   elif score < 60 and score >= 50:
+      alph = "C"
+      Score_grades.append(alph)
+      score_unit.append(3)
+   elif score < 50 and score >= 45:
+      alph = "D"
+      Score_grades.append(alph)
+      score_unit.append(2)
+   elif score < 45 and score >= 40:
+      alph = "E"
+      Score_grades.append(alph)
+      score_unit.append(1)
+   else:
+      alph = "E"
+      Score_grades.append(alph)
+      score_unit.append(0)
+
+#For statements
+for grades, course in zip(Score_grades, List_Courses):
+   print (f"you grade for {course} is {grades}")
+print(f"\n")
+
+for unit, units, Course in zip(score_unit,unit_courses,List_Courses):
+   GPA_Course = unit * units
+   GPA_Courses.append(GPA_Course)
+   print(F"Your GPA of {Course} is {GPA_Course}")
+print(f"\n")
+
+sum_units = sum([unit*units for unit,units in zip(score_unit,unit_courses)])
+sum_units_courses = sum(unit_courses)
+CGPA =  round(sum_units/sum_units_courses,2)
+if sum_units_courses != 0:
+   print(f"\nYour CGPA is {CGPA}")
+   if CGPA >= 4.5:
+      print(f"\nCongratulations🥳🎉, you are on a First Class🥳🎉")
+   elif CGPA < 4.5 and CGPA>= 3.5 :
+      print(f"\nCongratulations🥳🎉, you are on a Second Class Upper🥳🎉")
+   elif CGPA < 3.5 and CGPA>= 2.4 :
+      print(f"\nCongratulations, you are on a Second Class Lower")
+   elif CGPA < 2.4 and CGPA>= 1.5 :
+      print(f"\nCongratulations, you are on a Third Class/Pass")
+   else:
+      print("\nADVICE TO REDRAW")
+else: 
+   print("\nThe sum of your unit cannot be 0")
+
+#Strings connection
+name_function = "Afolake"
+name_function.replace("A","F") #replace a string
+name_function.split()#divide string
+name_function.join(name) #add string to string
+
+#here use of index in for loops was used efficiently
+word_list = []
+def Spongecase(name,text):
+    text_CONVERTED = name + "typed the word " + text
+    word_list = list(text_CONVERTED)
+    index = 0
+    for letter in word_list:
+      # used to like do dfferent things in 2 letter continously
+      if index % 2 == 0:
+        word_list[index] = letter.upper()
+      else:
+        word_list[index] = letter.lower()
+      index += 1
+    new = "".join(word_list) #convert a list back to a string
+    print(new)
+    return new
+        
+Name = input("Enter your name: ")
+print(f"Welcome {Name} \nWelcome to Spongecase game")
+text = input(f"Enter any word or sentence: ")
+Spongecase (Name,text)
+
+#normal function
+def addition(a,b):
+    print(f"{a+b}")
+    return (a,b)
+
+#lambda function    
+addition(3,4)
+adding_number = lambda a,b:a+b
+print (adding_number(5,7))
+
+square = lambda x:x**2
+print(square(7))
+
+print((lambda d,y : d*y)(34, 7)) ## no need to assign it to a variable, u can directly call it
+
+sub = lambda e,g,a : a - g -e
+print(sub(a = 309, e = 54, g =37))
+
+base = lambda num,base, base_num = 10 : (num *base) / base_num
+print(base(54, 6))
+
+#the use of args in lambda #this allows u to enter as much argument(input) as possible
+addition = lambda*args : sum(args)
+print (addition(3289,3208,39,43,5,7,3,45))
+
+higher_ord_fun = lambda j, fun : fun(j) / j #calling a lambda function inside a lambda function (nesting)
+higher_ord_fun(20, lambda d: d*49) # 20 * 49 then divides it back by 20
+
+'''using lambda statement to check if a number is even or odd, instead of using if and else statement '''
+type_digit = lambda x : (x % 2 and 'odd' or 'even')
+print(type_digit(983))
+
+sub_string = lambda string : string in "I love Sharwama"
+print(sub_string("food")) #what this function does is to check if the word(string) food (or any word) is in the stated set of word/words in the lambda function
+# this would be FALSE because food is part of the sentence
+print(sub_string("sharwama")) #this would be false because 's' is in capital in the function and we wrote lower case 's' (PYTHON IS CASE SENSITIVE)
+print(sub_string("love")) # TRUE
+
+''' INSTEAD OF USING FOR/WHILE LOOP TO CHECK IN NUMBERS IN A LIST IS GREATER THAN A NUMBER'''
+#filter function + lamba function
+num_list = [39,47,29,18,383,129,30,10,58,94]
+checking_greater = list(filter(lambda num : num > 30, num_list))
+print(checking_greater)
+
+''' LAMBDA in a DEFINED FUNCTION'''
+def new_func(num):
+    num_list = [39,47,29,18,383,129,30,10,58,94]
+    checking_greater = list(filter(lambda num : num > 30, num_list))
+    print(checking_greater)
+
+new_func(num)
+
+divide = list(filter(lambda num : (num% 4 == 0), num_list))
+print(divide)
+
+#map function + lambda function
+#what this does, is that it lets the function make the same changes to every element in the list
+#Example 1
+double_the_num = list(map(lambda num: num*2, num_list))
+print(double_the_num)
+#Example 2
+cube = map(lambda x: pow(x,3), num_list)
+print(list(cube))  #note the difference
+#Example 2 - MY ASSIGNMENT
+celcius = [0,10,20,30,40]
+fahrenheit = list(map(lambda cel, processing = 5 : (cel*processing)/9, celcius))
+print(fahrenheit)
+
+#REDUCE IN LAMBDA
+'''INSTEAD OF USING FOR AND WHILE LOOP, WE CAN SUM ALL THE ELEMENT IN A LIST USING LAMBDA FUNCTIONS'''
+from functools import reduce
+sum_celcius = reduce((lambda x,y: x+y), celcius)
+##what this does is to add every element together 
+print(sum_celcius)
+
+'''NESTING A LAMBDA FUNCTION IN A DEF FUNCTION'''
+def quadratic(a,b,c):
+   return lambda x: a*x**2 + b*x +c 
+f = quadratic(6,3,9) #quadratic(a,b,c)
+print(f(7)) #lambda x=7 
+#so that is 6*7**2 + 3*7 + 9
+
+#SORTED IN LAMBDA FUNCTION
+animals = ["whale","lion","dog", 'elephant','tiger']
+sorting = sorted(animals, key = lambda x:x)
+print(sorting)  #it rearranges it alphabetically
+
+#the 2 ways of writing class
+#1
+class robot: 
+    def introduce_self(self):
+        print(f"My name is {self.name}")
+        print(f"My favourite colour is {self.colour}")
+        print(f"My weight is {self.weight} kilo")
+
+r1 = robot()
+#r1 is an objet
+r1.name = "Tom"
+r1.colour = "Pink"
+r1.weight = 30
+
+r2 = robot()
+r2.name = "Jerry"
+r2.colour = "Green"
+r2.weight = 40
+
+r1.introduce_self()
+r2.introduce_self()
+
+#2
+class Robot:
+    def __init__ (self,name,colour,weight):
+        self.name = name
+        self.colour = colour
+        self.weight = weight
+
+    def introduce_self(self):
+        print(f"My name is {self.name}")
+        print(f"My favourite colour is {self.colour}")
+        print(f"My weight is {self.weight} kilo")
+
+R1 = Robot("tomm", "brown", 48)
+R2 = Robot("angela", "blue", 93)
+R1.introduce_self()
+R2.introduce_self()
+
+#trying to make 2 object interact with each other
+#2 or more object can interact with each other
+#making the class people
+class people:
+    def __init__(self,name,p,i,r):
+        self.name = name
+        self.personality = p
+        self.is_sitting = i
+        self.robot_owned = r
+
+    def sit_down(self):
+        self.is_sitting = True
+    def stand_up(self):
+        self.is_sitting = False
+
+    def introduce_self(self):
+        print(f"My name is {self.name}")
+        print(f"People say i have a {self.personality} personality")
+        print(f"My robot name is {self.robot_owned.name}")
+        if self.is_sitting == True:
+            print(f"And i am sitting down")
+        else: 
+            print(f"And i am standing up")
+
+R1 = Robot("tomm", "brown", 48)
+R2 = Robot("angela", "blue", 93)
+p1 = people("alice", "talkative", True, R1)
+p2 = people("Andrew", "kind", False, R2)
+
+p1.robot_owned.introduce_self()   
+p2.sit_down()
+p2.introduce_self()  

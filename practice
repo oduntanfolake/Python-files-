@@ -1,0 +1,32 @@
+'''User_name = input("PLEASE, Enter your name: ")
+Address = input("Where do you live: ")
+Meal_name = input("Which food do you want to buy: ")
+price = int(input("What is the price of the food: "))
+total_price = price+500
+print("Delivery confirmed✅")
+print(Meal_name," of price ", total_price," would be delivered to ",Address," address very soon")'''
+
+'''sec = int(input("Enter ant number of seconds you want me to convert: "))
+hours = int(sec/3600)
+minutes = int((sec%3600) / 60)
+seconds = int((sec%3600)%60)
+print(sec," seconds => ",hours,"hours, ",minutes,"mintues, ",seconds,"seconds.")'''
+i = 0
+while i<6:
+    num = int(input("Enter any number: "))
+    numb = 0
+    number = 0
+    if num >= numb:
+        numb = num
+    if i == 0:
+        number = num
+    else:
+        if num <=number:
+            number = num
+    i += 1
+    average_total = 0
+    average_total += num
+    average = average_total/6
+print ("THE HIGHEST NUMBER YOU TYPED IS ", numb)
+print ("THE LOWEST NUMBER YOU TYPED IS ", number)
+print("The average of all the numbers you typed is ",average_total)
